@@ -1,0 +1,6 @@
+yolov5
+opencv-python
+numpy
+dlib
+imgui_bundle
+scipy
